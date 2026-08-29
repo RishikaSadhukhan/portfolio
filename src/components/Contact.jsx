@@ -64,9 +64,6 @@ export default function Contact() {
                 <ArrowUpRightIcon size={18} />
               </span>
             </a>
-            <a className={styles.secondary} href={profile.phoneHref}>
-              {profile.phone}
-            </a>
           </div>
 
           <dl

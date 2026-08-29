@@ -10,8 +10,6 @@ export const profile = {
   availability: 'Open to SDE roles',
   location: 'Bhubaneswar, Odisha, India',
   email: 'rishikasadhukhan@gmail.com',
-  phone: '+91 98323 00919',
-  phoneHref: 'tel:+919832300919',
   education: 'B.Tech CSE, KIIT - CGPA 7.33 / 10',
   github: 'https://github.com/RishikaSadhukhan',
   githubHandle: '@RishikaSadhukhan',
