@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://portfolio-indol-iota-h8h13yo2ut.vercel.app/sitemap.xml
