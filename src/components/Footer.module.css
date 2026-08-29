@@ -1,0 +1,27 @@
+.footer {
+  padding-top: 44px;
+  padding-bottom: 44px;
+  margin-top: var(--section-gap);
+  border-top: 1px solid var(--line);
+}
+
+.inner {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--dim);
+}
+
+@media (max-width: 560px) {
+  .footer {
+    padding-top: 32px;
+    padding-bottom: 32px;
+  }
+
+  .inner {
+    gap: 10px;
+  }
+}

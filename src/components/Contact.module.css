@@ -1,0 +1,167 @@
+.section {
+  padding-top: var(--section-gap);
+}
+
+.label {
+  margin-bottom: 40px;
+}
+
+.panel {
+  border: 1px solid var(--line);
+  border-radius: 26px;
+  background: var(--surface);
+  padding: 64px;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+
+.headline {
+  font-family: var(--mono);
+  font-size: clamp(30px, 4.4vw, 60px);
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.04em;
+  color: var(--text-strong);
+}
+
+.body {
+  font-size: 18px;
+  line-height: 1.55;
+  color: var(--muted);
+  max-width: 620px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  align-items: center;
+}
+
+.primary {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 58px;
+  padding: 0 34px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-size: 17px;
+  font-weight: 500;
+  transition: filter 180ms ease;
+}
+
+.primary:hover {
+  color: var(--accent-ink);
+  filter: brightness(1.08);
+}
+
+.arrow {
+  display: flex;
+  transition: transform 180ms ease;
+}
+
+.primary:hover .arrow {
+  transform: translate(3px, -3px);
+}
+
+.secondary {
+  display: flex;
+  align-items: center;
+  min-height: 58px;
+  padding: 0 30px;
+  border-radius: 999px;
+  border: 1px solid var(--line-3);
+  font-family: var(--mono);
+  font-size: 15px;
+  color: var(--text-soft);
+  transition: border-color 180ms ease, color 180ms ease;
+}
+
+.secondary:hover {
+  border-color: var(--dim);
+  color: var(--text-strong);
+}
+
+.details {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  border-top: 1px solid var(--line);
+  padding-top: 30px;
+  margin: 0;
+}
+
+.detail {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.detailLabel {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--dim);
+}
+
+.detailValue {
+  margin: 0;
+  font-size: 15px;
+  color: var(--text-soft);
+}
+
+@media (max-width: 767px) {
+  .panel {
+    padding: 36px 28px;
+    gap: 28px;
+    border-radius: 22px;
+  }
+
+  .body {
+    font-size: 16.5px;
+  }
+
+  .details {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .label {
+    margin-bottom: 28px;
+  }
+
+  .panel {
+    padding: 30px 22px;
+    border-radius: 18px;
+  }
+
+  .actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .primary,
+  .secondary {
+    justify-content: center;
+    padding: 0 20px;
+    font-size: 15px;
+    word-break: break-word;
+  }
+
+  .details {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+
+  /* comfortable tap targets for the inline profile links */
+  .detailValue a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+}

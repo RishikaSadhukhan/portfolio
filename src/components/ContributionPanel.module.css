@@ -1,0 +1,481 @@
+/* Content inside the workflow panel. The panel shell, dotted background and
+   status bar stay in ReffConnectExperience.module.css - only what is drawn
+   inside changes per contribution. */
+
+.body {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  justify-content: space-between;
+}
+
+/* ---------- shared summary line ---------- */
+.summary {
+  margin-top: 26px;
+  max-width: 720px;
+  font-size: 14.5px;
+  line-height: 1.62;
+  color: var(--muted);
+}
+
+/* ==========================================================================
+   Workflow states (booking flow / professional workflow)
+   ========================================================================== */
+.trackHead {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.trackLabel {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  color: var(--muted-2);
+}
+
+.trackRule {
+  flex-grow: 1;
+  height: 1px;
+  background: #1f1d1b;
+}
+
+.trackArrow {
+  color: var(--dim);
+  display: flex;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.step {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  padding: 13px 14px;
+  background: var(--chip-2);
+  border: 1px solid var(--line-2);
+  border-radius: 6px;
+  transition: border-color 200ms ease, background-color 200ms ease;
+}
+
+.step:hover {
+  border-color: var(--line-3);
+  background-color: var(--chip);
+}
+
+.stepOn {
+  border-color: var(--accent);
+}
+
+.stepNum {
+  font-family: var(--mono);
+  font-size: 9.5px;
+  letter-spacing: 0.1em;
+  color: var(--dim);
+}
+
+.stepOn .stepNum {
+  color: var(--accent);
+}
+
+.stepTitle {
+  font-size: 12.5px;
+  line-height: 1.38;
+  color: var(--text);
+}
+
+.stepOn .stepTitle {
+  color: var(--text-strong);
+}
+
+.handoff {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 22px 0 0;
+}
+
+.handoffRule {
+  flex-grow: 1;
+  height: 1px;
+  background: var(--line-4);
+}
+
+.handoffChip {
+  padding: 10px 18px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  border-radius: 5px;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.1em;
+  font-weight: 700;
+  text-align: center;
+}
+
+.notes {
+  display: flex;
+  gap: 16px;
+  margin-top: 22px;
+  flex-wrap: wrap;
+}
+
+.note {
+  flex-grow: 1;
+  flex-basis: 240px;
+  max-width: 460px;
+  padding: 16px 18px;
+  border-radius: 6px;
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.noteViolet {
+  background: var(--note-violet-bg);
+  color: var(--note-violet-fg);
+}
+
+.noteTeal {
+  background: var(--note-teal-bg);
+  color: var(--note-teal-fg);
+}
+
+/* ==========================================================================
+   Page wireframe (Career & Landing, Our Mission)
+   ========================================================================== */
+.preview {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 14px;
+  border: 1px solid var(--line-2);
+  border-radius: 6px;
+  background: var(--chip-2);
+}
+
+.previewBar {
+  height: 8px;
+  width: 46%;
+  border-radius: 2px;
+  background: var(--line-3);
+}
+
+.previewHero {
+  height: 34px;
+  border-radius: 3px;
+  background: var(--chip-3);
+}
+
+.previewLine,
+.previewLineShort {
+  height: 6px;
+  border-radius: 2px;
+  background: var(--line-2);
+}
+
+.previewLineShort {
+  width: 62%;
+}
+
+.previewRow {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 2px;
+}
+
+.previewRow span {
+  height: 26px;
+  border-radius: 3px;
+  background: var(--chip-3);
+}
+
+/* ---------- Career & Landing ---------- */
+.pageGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.pageCard {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 20px;
+  border: 1px solid var(--line-2);
+  border-radius: 8px;
+  background: rgba(19, 19, 23, 0.55);
+}
+
+.pageMeta {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.pageName {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--text-strong);
+}
+
+.pageRole {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  color: var(--accent);
+}
+
+.didList {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.didItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13.5px;
+  color: var(--text-soft);
+}
+
+.didMark {
+  width: 5px;
+  height: 5px;
+  border-radius: 999px;
+  background: var(--dim);
+  flex-shrink: 0;
+}
+
+/* ---------- Our Mission ---------- */
+.facts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 0;
+}
+
+.fact {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 18px 20px;
+  border: 1px solid var(--line-2);
+  border-radius: 8px;
+  background: rgba(19, 19, 23, 0.55);
+}
+
+.factLabel {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  color: var(--muted-2);
+}
+
+.factValue {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin: 0;
+  font-size: 15px;
+  color: var(--text-bright);
+}
+
+.factArrow {
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+/* ==========================================================================
+   QA pass
+   ========================================================================== */
+.qaGrid {
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr);
+  gap: 20px;
+  align-items: stretch;
+}
+
+.qaFigure {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  padding: 20px 22px;
+  border: 1px solid var(--line-2);
+  border-radius: 8px;
+  background: rgba(19, 19, 23, 0.55);
+}
+
+.qaValue {
+  font-family: var(--mono);
+  font-size: 40px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1;
+  color: var(--text-strong);
+}
+
+.qaLabel {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  color: var(--muted-2);
+}
+
+.qaProcess {
+  display: grid;
+  /* wraps to fewer columns instead of squeezing the phase names */
+  grid-template-columns: repeat(auto-fit, minmax(122px, 1fr));
+  gap: 10px;
+}
+
+.qaPhase {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 9px;
+  padding: 16px 14px;
+  background: var(--chip-2);
+  border: 1px solid var(--line-2);
+  border-radius: 6px;
+}
+
+.qaPhaseNum {
+  font-family: var(--mono);
+  font-size: 9.5px;
+  letter-spacing: 0.1em;
+  color: var(--dim);
+}
+
+.qaPhaseName {
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  color: var(--text-strong);
+}
+
+.qaAreas {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.qaAreasLabel {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  color: var(--muted-2);
+}
+
+.qaAreaList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.qaArea {
+  font-family: var(--mono);
+  padding: 8px 14px;
+  border-radius: 6px;
+  background: var(--chip-2);
+  border: 1px solid var(--line-2);
+  font-size: 12px;
+  color: var(--text-soft);
+}
+
+/* ==========================================================================
+   Responsive
+   ========================================================================== */
+@media (max-width: 1180px) {
+  .steps {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767px) {
+  .facts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .stepTitle {
+    font-size: 13px;
+  }
+
+  .note {
+    max-width: none;
+    flex-basis: 100%;
+  }
+
+  .handoffChip {
+    font-size: 10px;
+    padding: 10px 14px;
+  }
+
+  .pageGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .qaGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .steps {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .step {
+    flex-direction: row;
+    align-items: baseline;
+    gap: 12px;
+    padding: 14px 16px;
+  }
+
+  .stepTitle {
+    font-size: 14px;
+  }
+
+  .handoff {
+    margin-top: 18px;
+  }
+
+  .handoffRule {
+    display: none;
+  }
+
+  .handoffChip {
+    width: 100%;
+  }
+
+  .summary {
+    font-size: 14px;
+    margin-top: 20px;
+  }
+
+  .qaPhase {
+    flex-direction: row;
+    align-items: baseline;
+    gap: 12px;
+    padding: 13px 16px;
+  }
+
+  .qaValue {
+    font-size: 34px;
+  }
+}

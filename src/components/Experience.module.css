@@ -1,0 +1,23 @@
+.section {
+  padding-top: var(--section-gap);
+}
+
+.label {
+  margin-bottom: 40px;
+}
+
+.blocks {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+@media (max-width: 560px) {
+  .label {
+    margin-bottom: 30px;
+  }
+
+  .blocks {
+    gap: 32px;
+  }
+}

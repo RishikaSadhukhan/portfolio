@@ -1,0 +1,45 @@
+.section {
+  padding-top: var(--section-gap);
+}
+
+.head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.allRepos {
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--muted);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: color 180ms ease;
+}
+
+.allRepos:hover {
+  color: var(--text-strong);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+@media (max-width: 560px) {
+  .head {
+    margin-bottom: 28px;
+  }
+
+  /* keep the tap target comfortable on touch screens */
+  .allRepos {
+    font-size: 12px;
+    min-height: 44px;
+    align-items: center;
+    margin: -12px 0;
+  }
+}
